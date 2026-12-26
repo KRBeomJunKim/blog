@@ -793,6 +793,7 @@ tags
 # Claude Code 로컬 설정 · 작업 지침
 .claude/
 CLAUDE.md
+!/CLAUDE.md
 CLAUDE.local.md
 
 # 비밀값
