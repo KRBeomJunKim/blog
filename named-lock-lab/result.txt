@@ -1,0 +1,48 @@
+Unable to find image 'mysql:8.4' locally
+8.4: Pulling from library/mysql
+211a3ec3a3f9: Pulling fs layer
+ee8a009f8abc: Pulling fs layer
+e42973c72023: Pulling fs layer
+081b97de671d: Pulling fs layer
+02e312e1ebfb: Pulling fs layer
+b26ad4903533: Pulling fs layer
+210dc7a9eba5: Pulling fs layer
+1492b2cd83bb: Pulling fs layer
+6911a5da9d0d: Pulling fs layer
+c913c87629d3: Pulling fs layer
+211a3ec3a3f9: Download complete
+081b97de671d: Download complete
+ee8a009f8abc: Download complete
+b26ad4903533: Download complete
+02e312e1ebfb: Download complete
+c913c87629d3: Download complete
+210dc7a9eba5: Download complete
+1492b2cd83bb: Download complete
+6911a5da9d0d: Download complete
+e42973c72023: Download complete
+9b5c9fc7ac68: Download complete
+7efa48b28fea: Download complete
+e42973c72023: Pull complete
+081b97de671d: Pull complete
+02e312e1ebfb: Pull complete
+ee8a009f8abc: Pull complete
+b26ad4903533: Pull complete
+1492b2cd83bb: Pull complete
+210dc7a9eba5: Pull complete
+6911a5da9d0d: Pull complete
+211a3ec3a3f9: Pull complete
+c913c87629d3: Pull complete
+Digest: sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea
+Status: Downloaded newer image for mysql:8.4
+== 실험 1. 옛 구조 — 해제한 뒤 커밋
+  B: 조회한 행	0
+  A: 조회한 행	0
+  최종 행 수: 2
+== 실험 2. 커밋한 뒤 해제, 락 전에 다른 테이블 읽기
+  B: 조회한 행	0
+  A: 조회한 행	0
+  최종 행 수: 2
+== 실험 3. 커밋한 뒤 해제, 락이 첫 문장
+  A: 조회한 행	0
+  B: 조회한 행	1
+  최종 행 수: 1
