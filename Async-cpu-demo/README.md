@@ -29,7 +29,8 @@ RPS_VALUE=8 WORKER_LIST="1 2 3 4" ./scripts/sweep-workers.sh
 
 - 결과 JSON 과 그래프가 `results/` 에 생긴다. 그래프는 `uv` 로 `scripts/plot.py` 를 돌려 그린다.
 - 작업 하나의 크기는 `SUM_N_VALUE` · `MEM_N_VALUE` · `MIXED_*_VALUE` 로 바꾼다. 글의 결과를 낸 크기는 기록에 남아 있지 않아, 기본값으로 돌리면 수치가 다를 수 있다.
-- IO 작업은 글에 적힌 `httpbin.org/delay/1` 대신 `jsonplaceholder.typicode.com` 을 차례로 20번 부르도록 되어 있다(`k8s/k6-job.yaml` 의 `FETCH_COUNT`). 바깥으로 나가는 요청이 막힌 클러스터에서는 실패한다.
+- IO · Mixed 작업의 요청은 글과 다르다. 글의 IO 작업은 `httpbin.org/delay/1` 을 한 번 부르지만, `k8s/k6-job.yaml` 은 `jsonplaceholder.typicode.com` 을 차례로 20번 부른다(`FETCH_COUNT`). 글의 그래프를 잰 뒤에 스크립트를 고쳤고, 그래프를 어느 쪽으로 쟀는지는 기록에 남아 있지 않다. `httpbin.org` 를 부르는 앞선 시나리오는 `loadtest/scenarios.js` 다.
+- 두 작업 모두 바깥으로 나가는 요청이 막힌 클러스터에서는 실패한다.
 
 ## 결과
 
